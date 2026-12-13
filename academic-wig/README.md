@@ -44,6 +44,18 @@ Version 0.14.0 · December 2026
 
 ---
 
+
+## The Paper / 学术成果
+
+**[《作为文献的同人：数字阅读界面的学术化转译》](./paper.md)**
+
+Milkyglassheart, 2026.
+
+*Not peer-reviewed, for obvious reasons.*
+
+未经同行评审，原因显而易见。
+
+
 祝诸位学术研读愉快！
 
 *Made by Milkyglassheart.*
